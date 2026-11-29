@@ -1,132 +1,40 @@
-# Hi there, I'm Kushmanmb 👋
+# Hey, I'm Kushmanmb 👋
 
-**Blockchain Software Engineer | Smart Contract Developer | Bitcoin & Ethereum Protocol Specialist**
+**Founder • Builder • Cybersecurity & blockchain developer**
 
-Welcome to my GitHub profile! I'm a dedicated blockchain developer passionate about building secure, efficient, and innovative solutions across the Bitcoin and Ethereum ecosystems.
+I build software focused on safer digital infrastructure, practical blockchain tools, and community impact. My current priorities are **0XCON Cybersecurity**, **GEN0X**, and **Recovery Forward Foundation**.
 
----
+## 🚀 Projects I'm building
 
-## 🚀 About Me
+| Project | What it does | Where to explore |
+| --- | --- | --- |
+| **0XCON Cybersecurity** | A developing security platform for monitoring, threat intelligence, investigations, and developer protection. | [0xcon.org](https://0xcon.org) · [0XCON organization](https://github.com/0xcon-security) |
+| **GEN0X** | Smart-contract and wallet tooling, including CREATE2 address generation, inspection, and secure development workflows. | Private development repository |
+| **Recovery Forward Foundation** | A nonprofit initiative building resources and support pathways for people pursuing recovery and reintegration. | [Foundation website](https://recoveryforwardfoundation.org) · [Website repository](https://github.com/Kushmanmb/recovery-forward-foundation) |
+| **OXYGEN** *(planned)* | Proposed token ecosystem connecting 0XCON and GEN0X. Still in design and testnet planning; **no public token has been issued**. | Development planning |
 
-I'm a software engineer specializing in blockchain technology with deep expertise in smart contract development, DeFi applications, wallet architecture, and security. I'm committed to advancing blockchain protocols and building robust applications that push the boundaries of decentralized finance.
+## 🧰 What I work with
 
-- 🔗 Building on **Bitcoin** and **Ethereum** networks
-- 🛡️ Focused on **security** and **protocol maintenance**
-- 💰 Developing **DeFi applications** and innovative financial protocols
-- 🔐 Working on **wallet solutions** and custody systems
-- 🌱 Continuously learning and contributing to blockchain innovation
-- 💡 Open to collaboration on cutting-edge blockchain projects
+- **Cybersecurity:** security tooling, vulnerability intelligence, monitoring, and application hardening
+- **Blockchain:** Ethereum, Base, Solidity, CREATE2, wallet infrastructure, and contract verification
+- **Engineering:** TypeScript, JavaScript, Python, GitHub Actions, and automated testing
+- **Infrastructure:** Cloudflare, APIs, authentication, deployment workflows, and operational security
 
----
+## 🔬 Additional public work
 
-## 🛠️ Technical Expertise
+- [Mnemonic Recovery Lab](https://github.com/Kushmanmb/Mnemonic-Recovery-Lab) — privacy-focused, offline wallet-recovery research tooling
+- [KSMB-1](https://github.com/Kushmanmb/KSMB-1) — experimental cryptographic signature research
 
-### Blockchain & Smart Contracts
-- **Smart Contract Development** - Solidity, Rust, Vyper
-- **Ethereum Ecosystem** - EVM, Layer 2 solutions, token standards
-- **Bitcoin Protocol** - Script, UTXO model, protocol maintenance
-- **DeFi Protocols** - AMMs, lending protocols, yield farming, derivatives
-- **Zero-Knowledge Proofs** - SP1, ZKP circuits, privacy-preserving systems
+## 🧭 How I build
 
-### Development Tools & Frameworks
-- **Smart Contract Development:** Hardhat, Foundry, Truffle, Brownie
-- **Testing & Security:** OpenZeppelin, Slither, Mythril, Echidna
-- **Languages:** Solidity, Rust, Python, JavaScript/TypeScript, Go
-- **Blockchain Analysis:** Etherscan, Blockchair, custom indexers
-- **ZK Frameworks:** SP1, Circom, Noir
+Security and maintainability come first: meaningful tests, clear documentation, reviewable changes, and no shortcuts with secrets or user funds.
 
-### Specializations
-- ⭐ Smart Contract Development & Auditing
-- ⭐ DeFi Protocol Design & Implementation
-- ⭐ Wallet Architecture & Security
-- ⭐ Bitcoin & Ethereum Protocol Maintenance
-- ⭐ Security & Vulnerability Analysis
-- ⭐ Zero-Knowledge Proof Systems
-- ⭐ Blockchain Integration & Infrastructure
+**Current focus:** ship trustworthy software, grow 0XCON responsibly, and build lasting support infrastructure through Recovery Forward Foundation.
+
+## 🔗 Links
+
+[0XCON](https://0xcon.org) · [0XCON GitHub](https://github.com/0xcon-security) · [Recovery Forward Foundation](https://recoveryforwardfoundation.org) · [GitHub](https://github.com/Kushmanmb)
 
 ---
 
-## 💼 Key Areas of Focus
-
-### Smart Contracts
-Designing and implementing secure, gas-optimized smart contracts for various use cases including tokens, governance, and complex financial instruments.
-
-### DeFi Applications
-Building decentralized finance protocols including automated market makers (AMMs), lending platforms, derivatives, and yield farming systems.
-
-### Wallet Solutions
-Developing secure wallet implementations with focus on key management, multi-signature schemes, and custody solutions.
-
-### Protocol Maintenance
-Contributing to Bitcoin and Ethereum protocol improvements, maintaining consensus mechanisms, and ensuring network security and efficiency.
-
-### Security
-Conducting thorough security analysis, vulnerability assessments, and implementing best practices to protect user funds and protocol integrity.
-
-### Zero-Knowledge Systems
-Implementing advanced cryptographic proofs for privacy-preserving applications and on-chain verification systems.
-
----
-
-## 📊 Featured Projects
-
-### [Proving PDFs in ZKP](https://github.com/Kushmanmb/Kushmanmb)
-Tools for verifying PDF documents within zero-knowledge proof systems. Enables proving that PDFs are signed by trusted authorities and contain specific text without revealing entire documents.
-
-- **Tech Stack:** Rust, SP1, Solidity, React, WebAssembly
-- **Key Features:** PKCS#7 signature validation, PDF text extraction, ZK circuits for on-chain verification
-
----
-
-## 📊 GitHub Activity
-
-![GitHub Stats](profile/stats.svg)
-
----
-
-## 🌐 Connect With Me
-
-- **X (Twitter):** [@kushmannmb](https://x.com/kushmannmb)
-- **GitHub:** [@Kushmanmb](https://github.com/Kushmanmb)
-- 📧 Open to inquiries for collaboration and opportunities
-
----
-
-## 🎯 Current Interests
-
-- 🔬 Advanced smart contract security and optimization
-- 🌉 Cross-chain interoperability and bridge protocols
-- 📈 DeFi innovation and new financial primitives
-- 🔐 Zero-knowledge proofs and privacy-preserving technologies
-- 🚀 Scaling solutions and protocol improvements
-- 🔄 Sustainable blockchain infrastructure
-
----
-
-## 📖 Philosophy
-
-I believe in building blockchain technology that is:
-- **Secure** - Prioritizing user safety and protocol integrity
-- **Efficient** - Optimizing for performance and cost-effectiveness
-- **Decentralized** - Maintaining the core principles of blockchain technology
-- **Accessible** - Making blockchain solutions available to everyone
-- **Innovative** - Pushing the boundaries of what's possible in Web3
-
----
-
-## 💡 Let's Collaborate!
-
-I'm always interested in:
-- 🤝 Contributing to open-source blockchain projects
-- 💬 Discussing protocol improvements and innovations
-- 🔍 Security audits and code reviews
-- 🚀 Building the next generation of DeFi applications
-- 📚 Knowledge sharing and community engagement
-
-**Feel free to reach out if you'd like to collaborate on blockchain projects or discuss the future of decentralized finance!**
-
----
-
-⭐️ If you find my work interesting, consider starring my repositories. Thanks for visiting!
-
-**Let's build the future of blockchain together.** 🔗✨
+*Open to constructive collaboration on security, blockchain tooling, and community-impact projects.*
