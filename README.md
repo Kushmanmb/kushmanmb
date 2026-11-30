@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.webp" alt="KUSHMANMB — Founder, Builder, Cybersecurity and Blockchain Engineer" width="100%">
+</p>
+
 # Hey, I'm Kushmanmb 👋
 
 **Founder • Builder • Cybersecurity & blockchain developer**
